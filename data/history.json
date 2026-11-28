@@ -3355,5 +3355,174 @@
       "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcDG4jQ_BBdDpKFuduxYQdKfXRUZ5rbZl-K9u5eQOixmpCGUsymTB_EZciGnM7vxkuhMwk63Ou33voRz4fe0FxQ75jkn3iTmmDJ6vNnNbPqtPNJsq53YqxkeXqwtDL7avwgUn474IJydnT042LGtFXaITzgsTbHusy45sqhbygKMa0EQ8poH7G3_bz4J_rdNgK1G8zMehNlq4OIkrJuA==",
       "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF226ciPMgiZb3Bct4xju6p-MiWg2dY0Om6AaddS7G_08KjFtVkOZZj-dtGamGgm0PfA5yR4oYP2YTlFAT9N5Cl_oYZNKRWEvwZ4jbtFMt0Focx3BgTNtY="
     ]
+  },
+  {
+    "week": "2026-11-29",
+    "amazon": [
+      {
+        "product": "마데카 크림 타임 리버스",
+        "asin": "B0GQ753N3D",
+        "est_monthly_sales": 300,
+        "category": "Beauty & Personal Care",
+        "bsr": 40041,
+        "review_count": 181,
+        "rating": 4.6,
+        "in_stock": true,
+        "price": 69158.0,
+        "source": "scrape",
+        "sentiment_score": null,
+        "sentiment_summary": "",
+        "sentiment_confidence": "low"
+      },
+      {
+        "product": "360도 샷 PDRN 리프팅 아이크림",
+        "asin": "B0GWJW37NW",
+        "est_monthly_sales": null,
+        "category": "Beauty & Personal Care",
+        "bsr": 94342,
+        "review_count": null,
+        "rating": null,
+        "in_stock": true,
+        "price": 37246.0,
+        "source": "scrape",
+        "sentiment_score": null,
+        "sentiment_summary": "",
+        "sentiment_confidence": "low"
+      },
+      {
+        "product": "마데카 크림 액티브 리뉴 PDRN",
+        "asin": "B0GQ753N3D",
+        "est_monthly_sales": 300,
+        "category": "Beauty & Personal Care",
+        "bsr": 40041,
+        "review_count": 181,
+        "rating": 4.6,
+        "in_stock": true,
+        "price": 69158.0,
+        "source": "scrape",
+        "sentiment_score": null,
+        "sentiment_summary": "",
+        "sentiment_confidence": "low"
+      }
+    ],
+    "google_trends": {
+      "US": {
+        "Centellian24": 12,
+        "Madeca Cream": 76
+      },
+      "JP": {
+        "Centellian24": 17,
+        "Madeca Cream": 36
+      }
+    },
+    "qoo10_jp": [
+      {
+        "product": "마데카 크림",
+        "sales_badge": null,
+        "category_rank": null,
+        "review_count": null,
+        "rating": null,
+        "in_stock": true,
+        "source": "scrape"
+      }
+    ],
+    "ulta": {
+      "review_count": 3,
+      "rating": 4.7,
+      "sku_count": 24,
+      "in_stock": true,
+      "sources": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "source": "gemini_grounding",
+      "confidence": "low"
+    },
+    "tiktok": {
+      "hashtag": "#Centellian24",
+      "post_count_est": 5000,
+      "top_view_count_est": 1000000,
+      "sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx38i_U3zsB29PLKdhRSGETc7Uwq96YnaLLNf829dtM74cQJHJXzqg2ggzwmvWTz6QvXrvES3G1FEmYZ2gXlWhKDCfT6P3RZaweoYdQx3RHE5jRIXLEzyYj1f8Yz1pNO3Kcqg=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDVZATOtLsF8r6gC_D5gB4ecmzbmnEwbdv1rgeascYh2nBw_cyrGdyNz-BVE0cFjHZhdJlqEaZxChMS0vejW7rZUVK0ycysKcVptPGl3msWfRX0JGDgvMkGkR9wkldguUX2gq9a3Xd4sHPso1jdTVdjRxdwGbMXDaqAZQomT_wZF4x8fneY2O3ap0OVb-vPhrFgI-SSorQE2VdGVOmXsbkwSJ_jgyKzdcTKuJJeeMG1REvHe51sSdn",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMp8RGgjc8vgjsJ9ieWezolgjZRFfIrxbMZpR7JIkDpTMMmG5nJuWKk0YsbtiWtNPa6LI8w2BCy_DXoNHmxa6aTHBmTW3RxbZgUaMtdOfEwItTwp6Ul-RfP7_KAI2oGHDkKI4dC4wfwEfuELhBLJfHy8qulByWECTAzsVsNDRZswo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPMD6wKgiDMkm1oZyf3BL1xR6vdYfN1Z0W23XBRtxG9HSfDxWZ3cgk6YkkEeKfbTMiFvNgKDr7SpjwXazRbbMkq91hSoFLmdR9EUbct-9mDHFIqDlqXTfX_NBRh4fRDKhHT7dHtrLBGELiCITxPtSK1jw2ykb6D2Z9YWwoSiM0ebI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBmv_bHJvbZosTn74Ch1LgyBZCWNWDXsHV55OqgwZvaApd-qfQjxZiLhPmEvN_i06VfCXCPB9HIvj0x4RPg3ZL6jPbPYiNHufl7-hLsjD7BUXCaLQen5Pd24ibWrUcTTLOq7s1CoLH2Wie_Wt9-mE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJQephuhwgKuafzyhfF8xJOB8FCHAxXZdWxKbgaScLGlX8p0hAV9XQzkVMbyVJkKcpTSfTEnm14XomcGfZiQoszrdbqz3heK_x9bRJAjZd39xBMhSpk0_aZOPOxa3_xWpzQPIaueMGu5viOQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp9BnnPxiK-4A_sqtis6UkNCvfxPFho1cCNrrSdSAgkjQuXcqDLwRorv9hTUlWqITV9TXczTy7tGmS8Gl49mpTdHxV4yI1gIvwl6pb0JixP2JlyNGlRVDal6iN_sByeGlW52L2FvEs7ucJv2hd7A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGivXkeOWIaqfXftNKaBvKMJmCo_hEC7DvtD5Q15nKyw1gclg_4NGgQgLY5HHXoyKMrNbNjqdLbMpCFbsM8E7UAtNvgDkwMZHlUDzsNLcQyXNz1qc5fSHdLR4xsUhLolDsIkWIJS-1bYF7c",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDrmTeUcVYwU_1RJ9LbO3_2_sICc5e3JHg7PLIEz81k6nDW2oaxKL6y-SBce3Kn8b17mRNerV2N_iePG40PxTx47_qbJJzsWcaYA4BtddN60eaFIlyXHBRXjwvCO1JwLSxIg0KHmxKkKMhtN0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhFnbOLUNyCmqdH3jZ9viG_6rA0oeEgra5rfhOAsbNERQb_UgFBr7i_TB9fg1RoBQMCw47GZAwpQr_zyKm3M2g0AoOdruRW5Odv1Z0Ra7YucQM_R-7FCXiDWNGhBubm-oZD1NLjg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0b_tjaiyFyApxc_vPM95j1MAl_fsXsh2mf02BBKL7O7jQVQz4wYsEXw6yZ75tYxzr5GgOeH1ZI_dL9d4gDZna2NLvhFip6IQbamvnyx49U70S_JkYS8cwf9n9pcrvzwmKRHT0Sw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm2pPnQu7epOcq08UGwm2n_ZcxCwVyy3Dns8E86MPrXpTP3jgVu-pypTcRPN1Fj6D5RcptTQW8Es3GZ-XG6u8iyB7nBSec1C4TYPtOYPrPWKcEXNfsyxuskBcBi0UyqQEXSgbUqzMaOwoWQWdYbmV-",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJiVY-6Q-BGKx-aLFWCDq35e1SMENoWb8GQ-V_rHF5zKVTcsTQVmZ6UP4PH8EZ-ELhUJ4IfRxwOonsMM5pNKHGv6mnQ3UPCNNpV3laJu8r59rvsQVIHHBgkC1kdmpjkjBWdUOJC0PZhwJ3wGNbN-SOXo551EKzU1QQ-UjdZGlXYJFlbd5CtqFmSPszL_N1JFc4_msoAIVSA7yfsZ6YGV8-WgFOG65xEqW5",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsq7TUvt1gehaqfoZ83TCSdn6e5R8i0mJk1zTHT2XpOKKPctPs6PdwU_YlaXoT7zLfbj_VJNsM79LEHq3PTWl8WEkHy-v7qVbOSY3efBW2DLkSugPiRDoy_sHB",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTNrsET8-iJkt7bdJXjRvuOCGI3VYZQ6ZEdQLb-bVkmD6p2pHzjr0YHxDz-Zo-AyycRYQD69XBPZAGkNUGB_vdpKSHttBsegiIb538rNV7IQrAyDmCrwN4RvW8kH2D9lPcXBJ5b0Hhnkt_Hg-SQHfI0wCOQOPPevTZQhT8He1p6b-mkw=="
+      ],
+      "source": "gemini_grounding",
+      "confidence": "low"
+    },
+    "instagram": {
+      "hashtag": "#Centellian24",
+      "post_count_est": "수천",
+      "sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRexJmFnAOB3ZoViHGgtoDNpm1yDTWN7Te65Fi4-abARLclgMn7oh1MR9IkQiNrcrmdKjxV5ZfY1uL6lkaXCVOH5r89WX9GqNmhYBNxNIDPYuJ8ySkH2eAcnxl2rQaZhprLgC0RO3PGq8wWtTiS70QaERPP_aAWUp3RWmoTbP9ud3KkvjppKmHKZZaiRp08KN3p58u54m05v4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJmEaSUPmhbVnsp0jpP3rB0a3XIVYd6fw5MT02-3QiII8uiq77tdXgzElGkc17CDtAm0mqO1EIWdeyOOwG0_r5s7LR7oCM4xIAYXHOvUNe6otebw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6Htpf97NcsVMCya19fqKPjriFHlR6IQuamZ48Ucq6VFDXyAfM4SP_0Vf6xGzwHDkvP8qEs88qnI7d1R0PT2VYIqHsd0O572EikyUIHY8u-9vWtPO6mjmssD1feqwJvY2K1RZdbYNDzQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQmBGXmc7aWBb-kFBXrlbhp-R-oeiTVLbxJdKoSw8nYm6fDMj-rhbLCal30Dx8YpcSxlQC1Cdg_BR3DhlSuWvKwHJiQ5s0LZx6Egd8Tx0DGzolJ-J2dA0bEBbxJTJmRF2gl_o=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqjtHCqV5abqdDUEU2ZFLUCOGJ2AHdcl-DcrT617uaRwhrnbeeBfG9BWtwVtAKPBnIlX9X48r0ug4sKdK7-ebF0_MWUQU_Vn0605l4K6_mbF1YOVi4cQim4s5T842MKc0WsabpfmQ=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk6fIX63-49lxTzSm_Yx0WQdulbqUerXQFp_yaZtb-xCcoG0p9SLISR3B5vOVboB1ePrmcsPXRkfHQQIXZpKvhRwb8YXf-OIz4q9O1QmHDAK1m8_0mm_utbl5t2kYsHkn4zHAv79E=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX3ao3hKuCuQkoUUX9EzAQOva3NRpgTsaCa5RDLMtrWc29zZJ0JBNUGEdYVJRzxFYTLVr0Ydu6M19vev6GhLISjmaIJBJUX3sKqATNnBxZLqz29ER1MF43VuB6ZQUcookgnt3H5bc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHTYw_nA3r8Q-YZjiSAL7xdbfue38wosXquGhuafVu8ijAQS1xpVlRk8B5pHhYwrlZDnGfEG-pNXiv3Pxfy4dHM_ufqgWOGswO4kofFVueaOp9NjSYAnnitfYLDYoHYDmjx-3kus_gGJLrZQauWYAL5etYoMKOfS6Wb6Po1ZAxK2DK",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoQJlJIo2l9iH2p9xhp7qKmYVSjPhhNCD50K5NyeGqAehDL80fjmq8-qKAR0Mds0-I9WGUa0e2xZ5sMHPkKuSElpBfV0gHpyGHRCtpojMytJCpAA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGivysIlaDOEv7eT1Yp-ZYfbp4udtAOHkWXLzYPVmFH07Q41RR0dF_NEy4UXp5gp94zmtfD29T2-7o9X09d52qmyUBiVJbtEpozFw_RiR3kN4cJrZqu0xM7rwsHBogLGqHGLpVs1MCFuguPiUqf7mLpyT1xuwnsCvXYOWTfnUy4",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFCbkPyAAY0hjOxyy7cJREPYV7gKUfaTaUSEB5GGupxXvPY-s8n_YIh4B7bfmaavYZ-r1eM5_myt0qjqw9CjDaPKhiaVIjSbTgn0S9UhQWPk6oFb4cSP4c5776h_C3T-IgHwV9J2FyGV3BWWEqIDHdoOGJNzhp5b80xPwAV0WW9B2Sn9Y7tthTl7359OpsoDmP-32NHIBgGYJIy_Ihwrllicoko6Rb8dSh23s4ieSW",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7WhnXmw7l6ddeHI2C3eCPUCmpnpE2CatylQ1VHY0eBgtt_QoO1hzDNYcYAr5z4paMDnRTceBiCXudOdnNqd_W3vU0UPw72oDZhKRhICehCvok9Tei9Uo2cUXY8Ts3PA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF7y6H9ZjTz1E6j_FYy6H1a9yqDfxDdVuQcu_trn9alLipG-BWSLesSm5S9Kl7I2Q2vurg_eX28CNq4yF5YIP1xHA-u86_2nlzssvKDVGB7sC1l-eBklu56yrAqZVBLeBJPdI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELzYYUBNBG8SrR8o012QNv6MtYdYbiUBMuCxsk_owyFQed58OuWVVVweFKi3bSIJQSIFY2aEncAd7NK269BnIHhVS8bZz6Sox73eCO4PuueaXs1bI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQspH3s5lKC7Gl_Azx4OjwDTjSzhFfVhYSU4Mr0bbX9G0Z-ul__bezSxkcI8T6Cie5dMKSBd2Ujrb-iIgtgVaJKCOVybajHlgWsPojRsktRQigzK9bTpH8"
+      ],
+      "source": "gemini_grounding",
+      "confidence": "low"
+    },
+    "ai_summary": "이번 주 센텔리안24의 아마존 지표를 보면, 동일 ASIN(B0GQ753N3D) 기준 '마데카 크림 액티브 리뉴 PDRN'의 **추정** 월 판매량은 300개로 유지되었고 BSR은 개선되었다. 반면, '마데카 크림 타임 리버스' (다른 ASIN)의 **추정** 월 판매량은 직전 주 600개에서 300개로 감소했으며 리뷰 수도 줄었다.\n\nGoogle Trends에서는 미국 시장에서 'Centellian24'와 'Madeca Cream'의 검색 관심도가 모두 상승했지만, 일본 시장에서는 'Madeca Cream' 검색량이 소폭 감소했다. Ulta에서는 리뷰 수가 직전 주 6개에서 3개로 감소를 보였다.\n\n소셜 미디어 지표는 전반적으로 하락세를 나타냈다. TikTok의 '#Centellian24' 해시태그 **추정** 게시물 수는 10만 개에서 5천 개로, **추정** 최다 조회수는 1천만 회에서 1백만 회로 크게 줄었다. Instagram 역시 '#Centellian24' **추정** 게시물 수가 '수십만'에서 '수천'으로 감소했다.",
+    "sources": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx38i_U3zsB29PLKdhRSGETc7Uwq96YnaLLNf829dtM74cQJHJXzqg2ggzwmvWTz6QvXrvES3G1FEmYZ2gXlWhKDCfT6P3RZaweoYdQx3RHE5jRIXLEzyYj1f8Yz1pNO3Kcqg=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDVZATOtLsF8r6gC_D5gB4ecmzbmnEwbdv1rgeascYh2nBw_cyrGdyNz-BVE0cFjHZhdJlqEaZxChMS0vejW7rZUVK0ycysKcVptPGl3msWfRX0JGDgvMkGkR9wkldguUX2gq9a3Xd4sHPso1jdTVdjRxdwGbMXDaqAZQomT_wZF4x8fneY2O3ap0OVb-vPhrFgI-SSorQE2VdGVOmXsbkwSJ_jgyKzdcTKuJJeeMG1REvHe51sSdn",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMp8RGgjc8vgjsJ9ieWezolgjZRFfIrxbMZpR7JIkDpTMMmG5nJuWKk0YsbtiWtNPa6LI8w2BCy_DXoNHmxa6aTHBmTW3RxbZgUaMtdOfEwItTwp6Ul-RfP7_KAI2oGHDkKI4dC4wfwEfuELhBLJfHy8qulByWECTAzsVsNDRZswo=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPMD6wKgiDMkm1oZyf3BL1xR6vdYfN1Z0W23XBRtxG9HSfDxWZ3cgk6YkkEeKfbTMiFvNgKDr7SpjwXazRbbMkq91hSoFLmdR9EUbct-9mDHFIqDlqXTfX_NBRh4fRDKhHT7dHtrLBGELiCITxPtSK1jw2ykb6D2Z9YWwoSiM0ebI=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBmv_bHJvbZosTn74Ch1LgyBZCWNWDXsHV55OqgwZvaApd-qfQjxZiLhPmEvN_i06VfCXCPB9HIvj0x4RPg3ZL6jPbPYiNHufl7-hLsjD7BUXCaLQen5Pd24ibWrUcTTLOq7s1CoLH2Wie_Wt9-mE=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJQephuhwgKuafzyhfF8xJOB8FCHAxXZdWxKbgaScLGlX8p0hAV9XQzkVMbyVJkKcpTSfTEnm14XomcGfZiQoszrdbqz3heK_x9bRJAjZd39xBMhSpk0_aZOPOxa3_xWpzQPIaueMGu5viOQ==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp9BnnPxiK-4A_sqtis6UkNCvfxPFho1cCNrrSdSAgkjQuXcqDLwRorv9hTUlWqITV9TXczTy7tGmS8Gl49mpTdHxV4yI1gIvwl6pb0JixP2JlyNGlRVDal6iN_sByeGlW52L2FvEs7ucJv2hd7A==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGivXkeOWIaqfXftNKaBvKMJmCo_hEC7DvtD5Q15nKyw1gclg_4NGgQgLY5HHXoyKMrNbNjqdLbMpCFbsM8E7UAtNvgDkwMZHlUDzsNLcQyXNz1qc5fSHdLR4xsUhLolDsIkWIJS-1bYF7c",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDrmTeUcVYwU_1RJ9LbO3_2_sICc5e3JHg7PLIEz81k6nDW2oaxKL6y-SBce3Kn8b17mRNerV2N_iePG40PxTx47_qbJJzsWcaYA4BtddN60eaFIlyXHBRXjwvCO1JwLSxIg0KHmxKkKMhtN0=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhFnbOLUNyCmqdH3jZ9viG_6rA0oeEgra5rfhOAsbNERQb_UgFBr7i_TB9fg1RoBQMCw47GZAwpQr_zyKm3M2g0AoOdruRW5Odv1Z0Ra7YucQM_R-7FCXiDWNGhBubm-oZD1NLjg==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0b_tjaiyFyApxc_vPM95j1MAl_fsXsh2mf02BBKL7O7jQVQz4wYsEXw6yZ75tYxzr5GgOeH1ZI_dL9d4gDZna2NLvhFip6IQbamvnyx49U70S_JkYS8cwf9n9pcrvzwmKRHT0Sw==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm2pPnQu7epOcq08UGwm2n_ZcxCwVyy3Dns8E86MPrXpTP3jgVu-pypTcRPN1Fj6D5RcptTQW8Es3GZ-XG6u8iyB7nBSec1C4TYPtOYPrPWKcEXNfsyxuskBcBi0UyqQEXSgbUqzMaOwoWQWdYbmV-",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJiVY-6Q-BGKx-aLFWCDq35e1SMENoWb8GQ-V_rHF5zKVTcsTQVmZ6UP4PH8EZ-ELhUJ4IfRxwOonsMM5pNKHGv6mnQ3UPCNNpV3laJu8r59rvsQVIHHBgkC1kdmpjkjBWdUOJC0PZhwJ3wGNbN-SOXo551EKzU1QQ-UjdZGlXYJFlbd5CtqFmSPszL_N1JFc4_msoAIVSA7yfsZ6YGV8-WgFOG65xEqW5",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsq7TUvt1gehaqfoZ83TCSdn6e5R8i0mJk1zTHT2XpOKKPctPs6PdwU_YlaXoT7zLfbj_VJNsM79LEHq3PTWl8WEkHy-v7qVbOSY3efBW2DLkSugPiRDoy_sHB",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTNrsET8-iJkt7bdJXjRvuOCGI3VYZQ6ZEdQLb-bVkmD6p2pHzjr0YHxDz-Zo-AyycRYQD69XBPZAGkNUGB_vdpKSHttBsegiIb538rNV7IQrAyDmCrwN4RvW8kH2D9lPcXBJ5b0Hhnkt_Hg-SQHfI0wCOQOPPevTZQhT8He1p6b-mkw==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRexJmFnAOB3ZoViHGgtoDNpm1yDTWN7Te65Fi4-abARLclgMn7oh1MR9IkQiNrcrmdKjxV5ZfY1uL6lkaXCVOH5r89WX9GqNmhYBNxNIDPYuJ8ySkH2eAcnxl2rQaZhprLgC0RO3PGq8wWtTiS70QaERPP_aAWUp3RWmoTbP9ud3KkvjppKmHKZZaiRp08KN3p58u54m05v4=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJmEaSUPmhbVnsp0jpP3rB0a3XIVYd6fw5MT02-3QiII8uiq77tdXgzElGkc17CDtAm0mqO1EIWdeyOOwG0_r5s7LR7oCM4xIAYXHOvUNe6otebw==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6Htpf97NcsVMCya19fqKPjriFHlR6IQuamZ48Ucq6VFDXyAfM4SP_0Vf6xGzwHDkvP8qEs88qnI7d1R0PT2VYIqHsd0O572EikyUIHY8u-9vWtPO6mjmssD1feqwJvY2K1RZdbYNDzQ==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQmBGXmc7aWBb-kFBXrlbhp-R-oeiTVLbxJdKoSw8nYm6fDMj-rhbLCal30Dx8YpcSxlQC1Cdg_BR3DhlSuWvKwHJiQ5s0LZx6Egd8Tx0DGzolJ-J2dA0bEBbxJTJmRF2gl_o=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqjtHCqV5abqdDUEU2ZFLUCOGJ2AHdcl-DcrT617uaRwhrnbeeBfG9BWtwVtAKPBnIlX9X48r0ug4sKdK7-ebF0_MWUQU_Vn0605l4K6_mbF1YOVi4cQim4s5T842MKc0WsabpfmQ=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk6fIX63-49lxTzSm_Yx0WQdulbqUerXQFp_yaZtb-xCcoG0p9SLISR3B5vOVboB1ePrmcsPXRkfHQQIXZpKvhRwb8YXf-OIz4q9O1QmHDAK1m8_0mm_utbl5t2kYsHkn4zHAv79E=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX3ao3hKuCuQkoUUX9EzAQOva3NRpgTsaCa5RDLMtrWc29zZJ0JBNUGEdYVJRzxFYTLVr0Ydu6M19vev6GhLISjmaIJBJUX3sKqATNnBxZLqz29ER1MF43VuB6ZQUcookgnt3H5bc=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHTYw_nA3r8Q-YZjiSAL7xdbfue38wosXquGhuafVu8ijAQS1xpVlRk8B5pHhYwrlZDnGfEG-pNXiv3Pxfy4dHM_ufqgWOGswO4kofFVueaOp9NjSYAnnitfYLDYoHYDmjx-3kus_gGJLrZQauWYAL5etYoMKOfS6Wb6Po1ZAxK2DK",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoQJlJIo2l9iH2p9xhp7qKmYVSjPhhNCD50K5NyeGqAehDL80fjmq8-qKAR0Mds0-I9WGUa0e2xZ5sMHPkKuSElpBfV0gHpyGHRCtpojMytJCpAA==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGivysIlaDOEv7eT1Yp-ZYfbp4udtAOHkWXLzYPVmFH07Q41RR0dF_NEy4UXp5gp94zmtfD29T2-7o9X09d52qmyUBiVJbtEpozFw_RiR3kN4cJrZqu0xM7rwsHBogLGqHGLpVs1MCFuguPiUqf7mLpyT1xuwnsCvXYOWTfnUy4",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFCbkPyAAY0hjOxyy7cJREPYV7gKUfaTaUSEB5GGupxXvPY-s8n_YIh4B7bfmaavYZ-r1eM5_myt0qjqw9CjDaPKhiaVIjSbTgn0S9UhQWPk6oFb4cSP4c5776h_C3T-IgHwV9J2FyGV3BWWEqIDHdoOGJNzhp5b80xPwAV0WW9B2Sn9Y7tthTl7359OpsoDmP-32NHIBgGYJIy_Ihwrllicoko6Rb8dSh23s4ieSW",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7WhnXmw7l6ddeHI2C3eCPUCmpnpE2CatylQ1VHY0eBgtt_QoO1hzDNYcYAr5z4paMDnRTceBiCXudOdnNqd_W3vU0UPw72oDZhKRhICehCvok9Tei9Uo2cUXY8Ts3PA==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF7y6H9ZjTz1E6j_FYy6H1a9yqDfxDdVuQcu_trn9alLipG-BWSLesSm5S9Kl7I2Q2vurg_eX28CNq4yF5YIP1xHA-u86_2nlzssvKDVGB7sC1l-eBklu56yrAqZVBLeBJPdI=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELzYYUBNBG8SrR8o012QNv6MtYdYbiUBMuCxsk_owyFQed58OuWVVVweFKi3bSIJQSIFY2aEncAd7NK269BnIHhVS8bZz6Sox73eCO4PuueaXs1bI=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQspH3s5lKC7Gl_Azx4OjwDTjSzhFfVhYSU4Mr0bbX9G0Z-ul__bezSxkcI8T6Cie5dMKSBd2Ujrb-iIgtgVaJKCOVybajHlgWsPojRsktRQigzK9bTpH8"
+    ]
   }
 ]
